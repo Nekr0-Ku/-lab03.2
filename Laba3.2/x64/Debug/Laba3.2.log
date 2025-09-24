@@ -1,0 +1,5 @@
+﻿  Laba3.2.cpp
+C:\Users\Admin\Desktop\Лаби\AP\Laba3\Laba3.2\Laba3.2\Laba3.2.cpp(35,3): error C2146: syntax error: missing ';' before identifier 'F'
+C:\Users\Admin\Desktop\Лаби\AP\Laba3\Laba3.2\Laba3.2\Laba3.2.cpp(34,6): warning C4552: '!': result of expression not used
+C:\Users\Admin\Desktop\Лаби\AP\Laba3\Laba3.2\Laba3.2\Laba3.2.cpp(35,1): error C2429: language feature 'init-statements in if/switch' requires compiler flag '/std:c++17'
+C:\Users\Admin\Desktop\Лаби\AP\Laba3\Laba3.2\Laba3.2\Laba3.2.cpp(35,5): error C2059: syntax error: '='
